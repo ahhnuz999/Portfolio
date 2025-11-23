@@ -1,14 +1,113 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Personal Portfolio</title>
-	<h1 style="color: dimgray;">Portfolio</h1>
-	<img src="https://scontent.fktm9-2.fna.fbcdn.net/v/t1.15752-9/582060884_1782793359045773_6304606743646565900_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=0024fc&_nc_ohc=G3apa51NGosQ7kNvwHWAmfo&_nc_oc=AdmA6PjxZl9leVZ06LTxzkaeMvcCs2AGmgClXMFX1wRe0ZKjSsRvbq_rTXkRLyBlgr4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fktm9-2.fna&oh=03_Q7cD3wFX_2pmP30_XjrO7UNeiy9gL0L8Qtv9CxyVCEM0_ZO5dg&oe=693E32DB">
-	
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anuj Pratap Singh — Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="profile-box">
+        <img src="https://media.licdn.com/dms/image/v2/D5603AQEdpQgrOdKAQA/profile-displayphoto-crop_800_800/B56Zh6GXTNHkAI-/0/1754395146181?e=1765411200&v=beta&t=b_B5rAqaXT3DNUB2U4KE1t-grz-aFp18Vx4v8i6CXrM" alt="Anuj Pratap Singh profile photo" class="profile-img">
+        <h1 class="site-title">Anuj Pratap Singh</h1>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about" class="about container">
+      <h2>Hi, I'm</h2>
+      <h1>Anuj Pratap Singh</h1>
+      <p>
+         A student developer passionate about web development, UI/UX,
+        and game creation. I enjoy building clean, functional, and visually appealing projects.
+      </p>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>Weather Web App</h3>
+        <p>A clean and simple weather dashboard using OpenWeatherMap API.</p>
+        <a href="#">View Project →</a>
+      </article>
+
+      <article class="project">
+        <h3>FPS Parkour City Tour</h3>
+        <p>A Unity FPS-style parkour experience blending game mechanics with exploration.</p>
+        <a href="#">View Project →</a>
+      </article>
+
+      <article class="project">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+        <a href="#">View Project →</a>
+      </article>
+
+      <article class="project">
+        <h3>To-Do App</h3>
+        <p>Minimal and fast to-do list web app with localStorage persistence.</p>
+        <a href="#">View Project →</a>
+      </article>
+
+      <article class="project">
+        <h3>Figma-Projects</h3>
+        <p>Figma projects mockups with the project links.</p>
+        <a href="#">View Project →</a>
+      </article>
+
+
+
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>Want to collaborate or ask a question? Send a message.</p>
+
+      <form class="contact-form" aria-label="Contact form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Rohan Shrestha — All Rights Reserved</small>
+    </div>
+  </footer>
+
+  <script>
+   
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
