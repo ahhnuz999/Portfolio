@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anuj Pratap Singh — Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HERO / HEADER -->
+  <header id="hero">
+
+
+    <!-- Background Video -->
+    <video autoplay loop muted playsinline id="video-background">
+      <source src="media/video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo-profile">
+        <!-- <img src="https://media.licdn.com/dms/image/v2/D5603AQEdpQgrOdKAQA/profile-displayphoto-crop_800_800/B56Zh6GXTNHkAI-/0/1754395146181?e=1765411200&v=beta&t=b_B5rAqaXT3DNUB2U4KE1t-grz-aFp18Vx4v8i6CXrM" 
+             alt="Anuj Pratap Singh" class="profile-img"> -->
+        <!-- <span class="logo">Anuj Portfolio</span> -->
+      </div>
+
+     <ul class="nav-links">
+  <li><a href="#about"><u>About</u></a></li>
+  <li><a href="#skills"><u>Skills</u></a></li>
+  <li><a href="#projects"><u>Projects</u></a></li>
+  <li><a href="#contact"><u>Contact</u></a></li>
+</ul>
+
+
+      <button class="menu-toggle" id="menu-button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+
+    <!-- Hero Text -->
+    <div class="hero-content">
+  <div class="hero-profile">
+    <img src="https://media.licdn.com/dms/image/v2/D5603AQEdpQgrOdKAQA/profile-displayphoto-crop_800_800/B56Zh6GXTNHkAI-/0/1754395146181?e=1765411200&v=beta&t=b_B5rAqaXT3DNUB2U4KE1t-grz-aFp18Vx4v8i6CXrM" 
+         alt="Profile" class="hero-profile-img">
+
+    <div class="hero-text">
+      <h1>Anuj Pratap Singh</h1>
+      <p>Frontend Developer & UI/UX Enthusiast</p>
+    </div>
+  </div>
+</div>
+
+  </header>
+
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about" class="about container">
+      <h1 class="title">About me</h1>
+      <p>
+         Hi, I'm Awnuz Pratap Singh, a undergraduate student of Herald College Kathmandu that is a prestigious college affiliated to UK based university Wolverhampton. I'm a passionate frontend developer and UI/UX enthusiast who enjoys creating
+  clean, modern, and interactive web experiences. I love experimenting with new design ideas, exploring creative interfaces, and building projects that feel smooth and intuitive.
+      </p>
+    </section>
+
+    <section id="skills" class="skills container">
+      <h1 class="title">Skills</h1>
+      <div class="skills-list">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Figma</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects container">
+      <h1 class="title">Projects</h1>
+
+      <div id="projects-grid">
+
+        <article class="project-card">
+          <h3>Weather Web App</h3>
+          <p>A clean and simple weather dashboard using OpenWeatherMap API.</p>
+          <a href="#">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>FPS Parkour City Tour</h3>
+          <p>A Unity FPS-style parkour experience blending game mechanics with exploration.</p>
+          <a href="#">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+          <a href="#">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>To-Do App</h3>
+          <p>Minimal and fast to-do list with localStorage persistence.</p>
+          <a href="#">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Figma-Projects</h3>
+          <p>Figma design mockups with project links.</p>
+          <a href="#">View Project →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact container">
+      <h1 class="title">Contact</h1>
+      <p class="indicate">Want to collaborate or ask a question? Send a message.</p>
+
+      <form id="contact-form-id" class="contact-form" aria-label="Contact form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Send Message</button>
+        <div id="form-message"></div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Anuj Pratap Singh — All Rights Reserved</small>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
